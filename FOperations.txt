@@ -1,0 +1,7 @@
+FOperations
+Compute F = A xor (B or (Not C))
+Get C bitmask from same formula knowing F, A, B
+
+The program require Microsoft Visual C++ 2008 Redistributable
+
+https://forum.tuts4you.com/topic/40855-foperations/#comment-197163

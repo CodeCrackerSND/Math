@@ -1,0 +1,7 @@
+SumGenInclNeg
+Generate two numbers which make specific sum/difference;
+for sum is true that any number should be smaller then sum result;
+for difference (sub) they are no boundaries.
+Source code Pelles C included.
+
+https://forum.tuts4you.com/topic/40874-sumgeninclneg/#comment-197255

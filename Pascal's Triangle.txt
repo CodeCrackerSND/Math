@@ -1,0 +1,9 @@
+Pascal's Triangle
+Pascal's Triangle solution solved, Pelles C compiler.
+Pascal's Triangle is a triangular array of numbers where each number
+is the sum of the two numbers directly above it.
+It is an essential tool in mathematics used to quickly find binomial
+coefficients, solve probability problems, and uncover hidden numeric patterns.
+
+https://forum.tuts4you.com/topic/40439-pascals-triangle/#comment-194963
+

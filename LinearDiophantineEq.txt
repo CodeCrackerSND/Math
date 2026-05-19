@@ -1,0 +1,5 @@
+LinearDiophantineEq
+will solve equation a*x+b*y=c
+where x and y are integers, nothing special about it.
+https://forum.tuts4you.com/topic/41870-lineardiophantineeq/#comment-202708
+

@@ -1,0 +1,7 @@
+SumOf2PowersExe
+Calculate a,b from formula a*2^power1 + b*2^power2 = value
+
+The program require Microsoft Visual C++ 2008 Redistributable
+
+https://forum.tuts4you.com/topic/40804-sumof2powersexe/#comment-196854
+
